@@ -1,12 +1,28 @@
-import { Catalogue } from "./components/catalogue.tsx";
+
 import { catalogue } from "./catalogue.ts";
+
+import { Catalogue } from "./components/catalogue.tsx";
+import { Entete } from "./components/Entete.tsx";
+
 
 function App() {
  return (
- <div>
- <h1>Mini-boutique</h1>
+
+ <>
+ <Entete nombreArticles={0} />
+ <main className="page">
+ <section>
  <Catalogue produits={catalogue} />
- </div>
- );
+ </section>
+ <aside className="panier">
+ <h2>Mon panier</h2>
+ </aside>
+ </main>
+</>
+);
 }
-export default App;
+
+export default App; 
+
+
+
