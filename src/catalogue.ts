@@ -1,6 +1,7 @@
 import type { Produit } from "./types.ts";
 
 
+
 export const catalogue: Produit[] = [
   { id: 1, nom: "Boubou brodé", prix: 25000, categorie: "vetements", stock: 8 },
   { id: 2, nom: "Chemise en wax", prix: 15000, categorie: "vetements", stock: 12 },
