@@ -1,5 +1,5 @@
 import type { Produit } from "../types.ts";
-import { CarteProduit } from "./carteProduit.tsx";
+import { CarteProduit } from "./CarteProduit.tsx";
 
 type CatalogueProps = {
   produits: Produit[];

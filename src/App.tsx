@@ -1,12 +1,12 @@
 import { useState } from "react";
 import { ajouterAuPanier, nombreArticles, retirerDuPanier } from "./panier.ts";
 import type { LignePanier, Produit } from "./types.ts";
-import { Panier } from "./components/panier.tsx";
+import { Panier } from "./components/Panier.tsx";
 
 
 import { catalogue } from "./catalogue.ts";
 
-import { Catalogue } from "./components/catalogue.tsx";
+import { Catalogue } from "./components/Catalogue.tsx";
 import { Entete } from "./components/Entete.tsx";
 import { BarreFiltres } from "./components/BarreFiltres.tsx";
 
